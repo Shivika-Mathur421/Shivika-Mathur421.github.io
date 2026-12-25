@@ -44,7 +44,7 @@ document.getElementById("contactForm").addEventListener("submit", function (even
     status.textContent = "Please enter a valid email address.";
   } else {
     const body = message + "\n\nFrom: " + name + " (" + email + ")";
-    window.location.href = "mailto:sshivika10@gmail.com?subject=Portfolio message&body=" + encodeURIComponent(body);
-    status.textContent = "Your email app should open. Press send there.";
+    window.open("https://mail.google.com/mail/?view=cm&fs=1&to=sshivika10@gmail.com&su=Portfolio%20message&body=" + encodeURIComponent(body), "_blank");
+    status.textContent = "Gmail should open in a new tab. Press send there.";
   }
 });
