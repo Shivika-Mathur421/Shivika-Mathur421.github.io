@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shivika Mathur | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <a class="logo" href="#about">Shivika Mathur</a>
+    <button id="menuBtn" aria-expanded="false" aria-controls="menu">Menu</button>
+    <nav id="menu">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="about">
+      <h1>I build things with Python and the web.</h1>
+      <p>I’m a Computer Science student at Poornima College of Engineering, Jaipur, graduating in 2027.</p>
+      <p><a href="https://github.com/Shivika-Mathur421">GitHub</a> and <a href="https://linkedin.com/in/shivika-mathur-8a2514311">LinkedIn</a></p>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <p><strong>Web:</strong> HTML, CSS, JavaScript (fundamentals), Flask (exposure), Streamlit</p>
+      <p><strong>Programming:</strong> Python, C++, C, MySQL, DSA, OOP</p>
+      <p><strong>AI and data:</strong> Machine Learning, Generative AI, LLM concepts, Prompt Engineering, Pandas, NumPy, Matplotlib, Seaborn, Power BI</p>
+      <p><strong>Tools:</strong> Git, GitHub, Jira Service Desk, MS Excel</p>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="filters">
+        <button data-filter="all" class="active">All</button>
+        <button data-filter="app">Apps</button>
+        <button data-filter="data">Data and ML</button>
+        <button data-filter="docs">Documents</button>
+      </div>
+
+      <article data-type="app">
+        <h3>SkillMirror</h3>
+        <p>A Streamlit app that reads a resume, matches its skills to a job role and suggests a learning roadmap. Built with Python and sentence-transformers.</p>
+        <a href="https://github.com/Shivika-Mathur421/SkillMirror">View SkillMirror code</a>
+      </article>
+
+      <article data-type="app">
+        <h3>VentPal</h3>
+        <p>A Streamlit chat app that spots emotion keywords with regular expressions, replies supportively and keeps the chat history.</p>
+        <a href="https://github.com/Shivika-Mathur421/Ventpal---Mental-Health-Chatbot">View VentPal code</a>
+      </article>
+
+      <article data-type="data">
+        <h3>Zomato Data Analysis</h3>
+        <p>Explores restaurant types, ratings, cost and online ordering with Pandas and Seaborn.</p>
+        <a href="https://github.com/Shivika-Mathur421/Zomato-Data-Analysis">View Zomato code</a>
+      </article>
+
+      <article data-type="data">
+        <h3>House Price Prediction</h3>
+        <p>Cleans housing data and compares SVM, Random Forest and Linear Regression models using MAPE. Built by following a GeeksforGeeks tutorial.</p>
+        <a href="https://github.com/Shivika-Mathur421/House-Price-Prediction-using-ML">View house price code</a>
+      </article>
+
+      <article data-type="data">
+        <h3>Machine Learning Lab</h3>
+        <p>Coursework notebooks covering K-Means, KNN, neural networks, Bayesian networks and locally weighted regression.</p>
+        <a href="https://github.com/Shivika-Mathur421/ML-Lab">View lab notebooks</a>
+      </article>
+
+      <article data-type="docs">
+        <h3>Online Food Ordering System</h3>
+        <p>A practice project with business and functional requirement documents and a workflow diagram.</p>
+        <a href="https://github.com/Shivika-Mathur421/food-ordering-brd-frd">View requirement documents</a>
+      </article>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <form id="contactForm" novalidate>
+        <label for="name">Your name</label>
+        <input id="name" type="text">
+        <label for="email">Your email</label>
+        <input id="email" type="email">
+        <label for="message">Message</label>
+        <textarea id="message" rows="4"></textarea>
+        <button type="submit">Open email draft</button>
+        <p id="status" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

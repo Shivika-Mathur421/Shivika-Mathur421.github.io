@@ -1,0 +1,32 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body { font-family: "Trebuchet MS", Verdana, sans-serif; line-height: 1.6; color: #182433; background: #f7f9fc; }
+a { color: #1d4ed8; }
+
+header { position: sticky; top: 0; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; padding: 14px 6%; background: #ffffff; border-bottom: 1px solid #d8e0ec; }
+.logo { font-weight: bold; text-decoration: none; }
+nav a { margin-left: 20px; text-decoration: none; }
+#menuBtn { display: none; }
+
+main { max-width: 760px; margin: auto; padding: 0 24px; }
+section { padding: 56px 0; scroll-margin-top: 60px; }
+h1 { font-size: clamp(2rem, 7vw, 3.2rem); line-height: 1.15; margin-bottom: 16px; }
+h2 { margin-bottom: 16px; }
+
+article { padding: 18px 0; border-top: 1px solid #d8e0ec; }
+
+button { font: inherit; padding: 8px 16px; border: 1px solid #1d4ed8; border-radius: 6px; background: #ffffff; color: #1d4ed8; cursor: pointer; }
+button.active, form button { background: #1d4ed8; color: #ffffff; }
+.filters { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
+.hidden { display: none; }
+
+form { display: flex; flex-direction: column; gap: 8px; }
+input, textarea { font: inherit; padding: 10px; border: 1px solid #9aa8bd; border-radius: 6px; }
+
+/* Phones */
+@media (max-width: 600px) {
+  #menuBtn { display: block; }
+  nav { display: none; width: 100%; }
+  nav.open { display: flex; flex-direction: column; }
+  nav a { margin: 8px 0 0; }
+}
